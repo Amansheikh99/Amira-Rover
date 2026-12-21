@@ -11,9 +11,9 @@ Each paper is read and summarized by one member in `docs/literature/<name>_paper
 | 5 | Shivansh | Robust Speech Recognition via Large-Scale Weak Supervision (Whisper) | ICML 2023 |
 | 6 | Shivansh | Zipformer: A faster and better encoder for automatic speech recognition | ICLR 2024 |
 | 7 | Shivansh | Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition | arXiv 1804.03209 (2018) |
-| 8 | Qazi | MobileNetV2: Inverted Residuals and Linear Bottlenecks | CVPR 2018 |
-| 9 | Qazi | BlazeFace: Sub-millisecond Neural Face Detection on Mobile GPUs | arXiv 1907.05047 (2019) |
-| 10 | Qazi | EdgeYOLO: An Edge-Real-Time Object Detector | arXiv 2302.07483 (2023) |
+| 8 | Inshaal | MobileNetV2: Inverted Residuals and Linear Bottlenecks | CVPR 2018 |
+| 9 | Inshaal | BlazeFace: Sub-millisecond Neural Face Detection on Mobile GPUs | arXiv 1907.05047 (2019) |
+| 10 | Inshaal | EdgeYOLO: An Edge-Real-Time Object Detector | arXiv 2302.07483 (2023) |
 | 11 | Yash | Facial emotion expressions in human-robot interaction: A survey | arXiv 2103.07169 (2021) |
 | 12 | Yash | Emotion Recognition for Human-Robot Interaction: Recent Advances and Future Perspectives | Frontiers in Robotics and AI, vol. 7 (2020) |
 | 13 | Yash | Endowing a NAO Robot With Practical Social-Touch Perception | Frontiers in Robotics and AI (2022) |
