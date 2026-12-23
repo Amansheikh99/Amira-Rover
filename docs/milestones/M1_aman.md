@@ -5,7 +5,7 @@ Group G03, AMIRA. Guide: Shri R.H. Rathod. Module: Core system, motion, safety, 
 ## My part in this milestone
 I worked on the core brain, the motion and safety logic and all sensors. These are the activities I did:
 - Selected and compared the 3 project ideas for the group and wrote the problem and goals sections.
-- Designed the core software structure (AMIRA 2.0) and the ESP32 motor and sensor protocol.
+- Designed the core software structure (AMIRA 1.0) and the ESP32 motor and sensor protocol.
 - Wrote the group literature survey structure and my own papers file.
 
 ## My view of the problem and goals (in short)
