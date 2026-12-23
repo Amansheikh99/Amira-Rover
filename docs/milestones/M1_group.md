@@ -31,12 +31,4 @@ Students and house members have no affordable assistant that understands speech,
 ## 6. Users, what it does, limits
 - Users: students studying at home, house members, and teachers in a classroom or lab.
 - What it does: talks, answers questions, runs study and home helpers, moves and turns, reports sensor readings, warns about gas or movement, greets known faces.
-- Limits: needs charged battery or power and a flat indoor floor; offline AI is slower and simpler than cloud AI; noisy rooms reduce speech accuracy; Hindi is supported only for common commands; the camera module is not yet attached; it is a learning prototype, not a certified safety or security device.
 
-## 7. Who does what
-| Member | Module |
-|---|---|
-| Shaikh Aman Javed | Core system, motion, safety, ESP32 firmware, sensors, orchestrator, team leader |
-| Shivansh Tandekar | Voice and web backend |
-| Yash P Pachare | Display UI, touch, web front end, tests, 3D body |
-| Qazi Inshaal | Vision and project website |
